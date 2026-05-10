@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Blood Donors</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1 class="page-title">Search Blood Donors🩸</h1>
+
+    <div class="form-container">
+        <form method="POST">
+            <input type="text" name="blood" placeholder="Enter Blood Group🩸(e.g., A+)" required>
+            <button type="submit" class="btn">Search</button>
+            <a href="/" class="home-btn">Home</a>
+        </form>
+    </div>
+
+    {% if message %}
+        <p style="text-align:center; font-size:20px; margin-top:20px;">{{ message }}</p>
+    {% endif %}
+
+    {% if donors %}
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Blood</th>
+                    <th>Phone</th>
+                    <th>Alt Phone</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>Gender</th>
+                </tr>
+                {% for d in donors %}
+                <tr>
+                    <td>{{ d[0] }}</td>
+                    <td>{{ d[1] }}</td>
+                    <td>{{ d[2] }}</td>
+                    <td>{{ d[3] }}</td>
+                    <td>{{ d[4] or "" }}</td>
+                    <td>{{ d[5] or "" }}</td>
+                    <td>{{ d[6] or "" }}</td>
+                    <td>{{ d[7] or "" }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    {% endif %}
+</body>
+</html>-

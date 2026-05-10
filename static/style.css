@@ -1,0 +1,127 @@
+/* Center everything */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center; 
+    align-items: center;     
+    background-color:#f4e9e9;
+    
+    font-family: Arial, sans-serif;
+}
+
+/* Page title outside the form box */
+.page-title {
+    font-size: 32px;      
+    margin-bottom: 20px;  
+}
+
+/* Form container */
+.form-container {
+    background-color: rgb(241, 235, 235);
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    text-align: left;      
+    width: 400px;          
+}
+
+/* Inputs: slightly smaller and light margin */
+form input[type="text"] {
+    width: 90%;        /* slightly smaller than full width */
+    padding: 8px;
+    margin: 6px 0;     /* light margin between inputs */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+    background-color: #007bff;
+    color: rgb(244, 239, 239);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+a.home-btn {
+    display: inline-block;
+    background-color: #007bff; 
+    color: rgb(242, 236, 236);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+a.home-btn:hover {
+    background-color: #0056b3;
+}
+/* Donor List Table */
+.table-container {
+    display: flex;
+    justify-content: center; /* center table horizontally */
+    margin-bottom: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 900px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #007bff;
+    color: rgb(247, 240, 240);
+}
+
+/* Delete button */
+a.btn {
+    background-color: #007bff;
+    color: rgb(230, 221, 221);
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+a.btn:hover {
+    background-color: #f3ebeb; /* red hover for delete */
+}
+
+/* Home button */
+a.home-btn {
+    display: inline-block;
+    background-color: #007bff; 
+    color: rgb(236, 230, 230);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+a.home-btn:hover {
+    background-color: #0056b3;
+}
+.input-box {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}

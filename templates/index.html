@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Bank Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto 0 auto;
+            text-align: center;
+        }
+
+        .page-title {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        /* ✅ Success message style */
+        .success-msg {
+            color: green;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 600px) {
+            .btn-group {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- Title -->
+        <h1 class="page-title">Blood Bank & Donation Management</h1>
+
+        <!-- ✅ Success Message -->
+        {% if request.args.get('msg') == 'success' %}
+            <p class="success-msg">✅ Donor details stored successfully!</p>
+        {% endif %}
+
+        <p class="subtitle">Welcome! Choose an action below:</p>
+
+        <!-- Buttons -->
+        <div class="btn-group">
+            <a href="/add" class="btn">Donor Registration</a>
+            <a href="/donors" class="btn">View Donor List</a>
+            <a href="/search" class="btn">Search Blood</a>
+        </div>
+
+        <!-- Image -->
+        <img src="{{ url_for('static', filename='blood_logo.png') }}" alt="Blood Bank Logo" class="logo">
+
+    </div>
+</body>
+</html>

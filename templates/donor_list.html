@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donor List</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1 class="page-title">Donor List📉</h1>
+
+    <!-- Centered table -->
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>S.no</th>
+                <th>Name</th>
+                <th>Blood</th>
+                <th>Phone</th>
+                <th>Alt Phone</th>
+                <th>Email</th>
+                <th>Address</th>
+                <th>Gender</th>
+                <th>Action</th>
+            </tr>
+            {% for d in donors %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td>{{ d[1] }}</td>
+                <td>{{ d[2] }}</td>
+                <td>{{ d[3] }}</td>
+                <td>{{ d[4] }}</td>
+                <td>{{ d[5] }}</td>
+                <td>{{ d[6] }}</td>
+                <td>{{ d[7] }}</td>
+                <td>
+                    <a href="/delete/{{ d[0] }}" class="btn">Delete</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+
+    <a href="/" class="home-btn">Home</a>
+</body>
+</html>
